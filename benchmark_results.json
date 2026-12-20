@@ -1,0 +1,74 @@
+[
+  {
+    "distribution": "Sequential",
+    "n": 20000,
+    "eps": 8,
+    "segments": 1,
+    "avg_probes": 5.0,
+    "max_probes": 5,
+    "binary_log2_n": 14.288,
+    "build_ms": 4.09,
+    "lookup_us": 1.21,
+    "sample_size": 2000
+  },
+  {
+    "distribution": "Sequential",
+    "n": 20000,
+    "eps": 32,
+    "segments": 1,
+    "avg_probes": 6.998,
+    "max_probes": 7,
+    "binary_log2_n": 14.288,
+    "build_ms": 5.04,
+    "lookup_us": 1.48,
+    "sample_size": 2000
+  },
+  {
+    "distribution": "Uniform",
+    "n": 20000,
+    "eps": 8,
+    "segments": 250,
+    "avg_probes": 5.247,
+    "max_probes": 6,
+    "binary_log2_n": 14.288,
+    "build_ms": 37.61,
+    "lookup_us": 4.79,
+    "sample_size": 2000
+  },
+  {
+    "distribution": "Uniform",
+    "n": 20000,
+    "eps": 32,
+    "segments": 15,
+    "avg_probes": 7.064,
+    "max_probes": 8,
+    "binary_log2_n": 14.288,
+    "build_ms": 31.79,
+    "lookup_us": 3.31,
+    "sample_size": 2000
+  },
+  {
+    "distribution": "Lognormal",
+    "n": 20000,
+    "eps": 8,
+    "segments": 255,
+    "avg_probes": 5.253,
+    "max_probes": 6,
+    "binary_log2_n": 14.288,
+    "build_ms": 45.04,
+    "lookup_us": 5.75,
+    "sample_size": 2000
+  },
+  {
+    "distribution": "Lognormal",
+    "n": 20000,
+    "eps": 32,
+    "segments": 34,
+    "avg_probes": 7.061,
+    "max_probes": 8,
+    "binary_log2_n": 14.288,
+    "build_ms": 28.2,
+    "lookup_us": 2.0,
+    "sample_size": 2000
+  }
+]
